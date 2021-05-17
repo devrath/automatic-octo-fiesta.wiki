@@ -1,7 +1,7 @@
 | Title |
 | ----- |
 | [The espresso formulae](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#the-espresso-formulae) |
-| Why to use `onView` instead of `findViewById` |
+| [Why to use `onView` instead of `findViewById`](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#why-to-use-onview-instead-of-findviewbyid) |
 
 ### The espresso formulae
 
