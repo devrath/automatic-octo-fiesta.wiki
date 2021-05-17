@@ -1,6 +1,7 @@
 | Title |
 | ----- |
-| AndroidJUnit4 |
+| [AndroidJUnit4](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4) |
+| ActivityTestRule |
 
 
 ### Annotation - AndroidJUnit4
@@ -14,3 +15,25 @@ class MainActivityTest {
 }
 ````
 `AndroidJUnit4::class` --> This specifies the tests written in this class is an `android test`
+
+### ActivityTestRule
+
+````kotlin
+@RunWith(AndroidJUnit4ClassRunner::class)
+class MainActivityTest {
+
+    @Rule @JvmField
+    var activityRule = ActivityTestRule<MainActivity>(MainActivity::class.java)
+
+    
+    @Test
+    fun greet() {
+
+    }
+
+}
+````
+
+* ActivityTestRule is used to tell espresso which activity to run before running the tests in the test class.
+* By this rule the `activity` is run every time before each test. 
+* `@JvmField`, this is required to make the `@Rule` work.
