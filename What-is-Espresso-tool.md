@@ -22,4 +22,4 @@
 * One such example can be that your test code can try to click on a button before it is rendered on the screen, It may seem bizarre but the machine is very fast and the test code may send events before the app is ready.
 * Espresso solves this problem by checking the main thread message queue to find out whether any actions are pending. The main thread contains the instructions to render the app on the screen.
 * Espresso always performs this check of finding out that the main message queue is empty before performing the test events like `click`, `type`, `swipe`
-* Also if there are any background tasks that are taking place, the espresso tool waits for the background tasks to complete and then perform the test action on the application.
+* Also if there are any background tasks that are taking place, the espresso tool waits for the background tasks to complete and then performs the test action on the application.
