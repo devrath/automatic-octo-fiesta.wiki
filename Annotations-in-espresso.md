@@ -45,5 +45,5 @@ class MainActivityTest {
 ````kotlin
 onView(ViewMatcher)   // Locate a view on the screen. 
 .perform(ViewAction)  // Perform a action on the screen like clicking, typing etc.
-.check(assertion)     // Also we can can check that whether it works as expected.
+.check(Assertion)     // Also we can can check that whether it works as expected.
 ````
