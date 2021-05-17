@@ -2,7 +2,7 @@
 | ----- |
 | [The espresso formulae](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#the-espresso-formulae) |
 | [Why to use `onView` instead of `findViewById`](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#why-to-use-onview-instead-of-findviewbyid) |
-[ [Fluent API](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#fluent-api) |
+| [Fluent API](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#fluent-api) |
 
 ### The espresso formulae
 
