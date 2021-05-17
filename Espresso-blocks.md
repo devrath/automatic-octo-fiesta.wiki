@@ -1,6 +1,6 @@
 | Topic |
 | ----- |
-| Adding an instrumentation runner |
+| [Adding an instrumentation runner](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-blocks#adding-an-instrumentation-runner) |
 | Adding the espresso dependency |
 
 ### Adding an instrumentation runner
