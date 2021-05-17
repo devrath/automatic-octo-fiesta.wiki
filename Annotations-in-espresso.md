@@ -1,6 +1,6 @@
 | Title |
 | ----- |
-| [AndroidJUnit4ClassRunner](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4) |
+| [AndroidJUnit4ClassRunner](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4classrunner) |
 | [ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#activitytestrule) |
 
 
