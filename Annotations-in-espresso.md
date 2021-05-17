@@ -2,6 +2,7 @@
 | ----- |
 | [AndroidJUnit4ClassRunner](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4classrunner) |
 | [ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#activitytestrule) |
+| [The espresso formulae]() |
 
 
 ### Annotation - AndroidJUnit4ClassRunner
@@ -33,3 +34,5 @@ class MainActivityTest {
 * ActivityTestRule is used to tell espresso which activity to run before running the tests in the test class.
 * By this rule the `activity` is run every time before each test. 
 * `@JvmField`, this is required to make the `@Rule` work.
+
+### The espresso formulae
