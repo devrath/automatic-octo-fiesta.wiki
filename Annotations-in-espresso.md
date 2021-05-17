@@ -25,12 +25,8 @@ class MainActivityTest {
     @Rule @JvmField
     var activityRule = ActivityTestRule<MainActivity>(MainActivity::class.java)
 
-    
     @Test
-    fun greet() {
-
-    }
-
+    fun greet() { }
 }
 ````
 
