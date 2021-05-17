@@ -2,6 +2,7 @@
 | ----- |
 | [The espresso formulae](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#the-espresso-formulae) |
 | [Why to use `onView` instead of `findViewById`](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#why-to-use-onview-instead-of-findviewbyid) |
+[ [Fluent API]() |
 
 ### The espresso formulae
 
@@ -15,4 +16,6 @@ onView(ViewMatcher)   // Locate a view on the screen.
 ### Why to use `onView` instead of `findViewById`
 * This is because of `synchronization`. 
 * By using `onView`, the espresso will wait for the application to become idle and then perform the test, Otherwise, the application will be `flaky`. This ensures that the views are properly rendered and there are no pending `async tasks`
-* If we use `findViewById`, the app looses the synchronization event may trigger before the UI is rendered.
+* If we use `findViewById`, the app loses the synchronization event that may trigger before the UI is rendered.
+
+### Fluent API
