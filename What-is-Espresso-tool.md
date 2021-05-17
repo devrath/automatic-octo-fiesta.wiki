@@ -6,4 +6,8 @@
 * Espresso is a great library for UI testing 
 * Espresso helps to write `automated` test cases so that they can be run multiple times 
 * When you are writing an android application, We can test the application manually by looking at the screen finding the `input fields`, `action buttons` but it is a tedious job and we may miss corner cases in it.
-* Having automated tests ensures that everytime we make changes for the application on new changes, We can just run the automated test cases to validate that everything is running as expected.
+* Having automated tests ensures that every time we make changes for the application on new changes, We can just run the automated test cases to validate that everything is running as expected.
+
+### How the Espresso works
+* In addition to the `apk` of the app, espresso installs the `test apk` and sends UI events from the test apk to the app and observers what happens like whether the button is clicked, whether the list is scrolled etc.
+* Espresso works only for a single application, If we want to automate across multi apps, we need to use `UI-automater`
