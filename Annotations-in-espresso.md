@@ -1,20 +1,20 @@
 | Title |
 | ----- |
-| [AndroidJUnit4](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4) |
+| [AndroidJUnit4ClassRunner](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4) |
 | [ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#activitytestrule) |
 
 
-### Annotation - AndroidJUnit4
+### Annotation - AndroidJUnit4ClassRunner
 
 ````kotlin
-@RunWith(AndroidJUnit4::class)
+@RunWith(AndroidJUnit4ClassRunner::class)
 class MainActivityTest {
     @Test
     fun greet() {
     }
 }
 ````
-`AndroidJUnit4::class` --> This specifies the tests written in this class is an `android test`
+`AndroidJUnit4ClassRunner::class` --> This specifies the tests written in this class is an `android test`
 
 ### ActivityTestRule
 
