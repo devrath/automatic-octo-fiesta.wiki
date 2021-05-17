@@ -3,6 +3,7 @@
 | [The espresso formulae](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#the-espresso-formulae) |
 | [Why to use `onView` instead of `findViewById`](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#why-to-use-onview-instead-of-findviewbyid) |
 | [Fluent API](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts#fluent-api) |
+| Hamcrest Matcher |
 
 ### The espresso formulae
 
@@ -20,3 +21,5 @@ onView(ViewMatcher)   // Locate a view on the screen.
 
 ### Fluent API
 * Once we have a reference with the help of `OnView` we can chain any number of actions until it is pertaining to that particular view because each action returns a `view-interaction`.
+
+### Hamcrest Matcher
