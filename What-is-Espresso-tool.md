@@ -11,3 +11,8 @@
 ### How the Espresso works
 * In addition to the `apk` of the app, espresso installs the `test apk` and sends UI events from the test apk to the app and observers what happens like whether the button is clicked, whether the list is scrolled etc.
 * Espresso works only for a single application, If we want to automate across multi apps, we need to use `UI-automater`
+
+### Advantages of using Espresso 
+* It is a part of the android support library and we can be confident that it has support for the foreseeable future.
+* It provides `grey box testing` meaning that the tool has access to the code like the `ID` to automate the tests.
+* `Synchronization` is most important feature provided by this tool, meaning there is proper synchronization between the application and the test code
