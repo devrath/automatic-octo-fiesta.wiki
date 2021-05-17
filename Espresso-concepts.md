@@ -13,3 +13,6 @@ onView(ViewMatcher)   // Locate a view on the screen.
 ````
 
 ### Why to use `onView` instead of `findViewById`
+* This is because of `synchronization`. 
+* By using `onView`, the espresso will wait for the application to become idle and then perform the test, Otherwise, the application will be `flaky`. This ensures that the views are properly rendered and there are no pending `async tasks`
+* If we use `findViewById`, the app looses the synchronization event may trigger before the UI is rendered.
