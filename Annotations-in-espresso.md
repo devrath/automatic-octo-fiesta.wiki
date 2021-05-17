@@ -2,8 +2,6 @@
 | ----- |
 | [AndroidJUnit4ClassRunner](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#annotation---androidjunit4classrunner) |
 | [ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#activitytestrule) |
-| [The espresso formulae](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso#the-espresso-formulae) |
-
 
 ### Annotation - AndroidJUnit4ClassRunner
 
@@ -38,12 +36,3 @@ class MainActivityTest {
 * `@JvmField`, this is required to make the `@Rule` work.
 
 ***
-
-### The espresso formulae
-
-* The espresso formulae consist of three parts **`ViewMatcher`**`<--->`**`ViewAction`**`<--->`**`ViewAssertion`**
-````kotlin
-onView(ViewMatcher)   // Locate a view on the screen. 
-.perform(ViewAction)  // Perform a action on the screen like clicking, typing etc.
-.check(Assertion)     // Also we can can check that whether it works as expected.
-````
