@@ -9,7 +9,8 @@ Welcome to the automatic-octo-fiesta wiki!
 | Test doubles |
 | ------------ |
 | [What is a test double, why we need it](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-a-test-double,-why-we-need-it) |
-| [What is mocks](https://github.com/devrath/automatic-octo-fiesta/wiki/What-are-mocks) |
+| [What is mock](https://github.com/devrath/automatic-octo-fiesta/wiki/What-are-mocks) |
+| [What is stub](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-stub) |
 | [What is spying](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-spying) |
 
 | Templates in test |
