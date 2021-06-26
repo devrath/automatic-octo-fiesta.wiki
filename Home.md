@@ -6,6 +6,10 @@ Welcome to the automatic-octo-fiesta wiki!
 | [Testing Pyramid](https://github.com/devrath/automatic-octo-fiesta/wiki/Testing-Pyramid) |
 | [Segregating the tests in android](https://github.com/devrath/automatic-octo-fiesta/wiki/Segregating-the-tests-in-android) |
 
+| Templates in test |
+| ------- |
+| [**`AAA-Templete`**](https://github.com/devrath/automatic-octo-fiesta/wiki/AAA-Templete) |
+
 | About MockK |
 | ------- |
 | [Official Website of MockK](https://mockk.io/ANDROID.html) |
