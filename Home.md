@@ -9,6 +9,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | About MockK |
 | ------- |
 | [Official Website of MockK](https://mockk.io/ANDROID.html) |
+| [Checking if the function call in the view model is invoked](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-the-function-call-in-the-view-model-is-invoked) |
 
 
 | Espresso |
