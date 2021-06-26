@@ -10,6 +10,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | ------- |
 | [Official Website of MockK](https://mockk.io/ANDROID.html) |
 | [Checking if the function call in the view model is invoked](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-the-function-call-in-the-view-model-is-invoked) |
+| [Checking if a method in the API interface is called](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-a-method-in-the-API-interface-is-called) |
 
 
 | Espresso |
