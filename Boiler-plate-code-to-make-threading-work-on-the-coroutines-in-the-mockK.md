@@ -9,7 +9,7 @@ val coroutineTestRule = CoroutinesTestRule()
 val instantTaskExecutorRule = InstantTaskExecutorRule()
 ```
 
-### *`Definethe below class`*
+### *`Define the below class`*
 ```kotlin
 /**
  * Sets the main coroutines dispatcher for unit testing.
