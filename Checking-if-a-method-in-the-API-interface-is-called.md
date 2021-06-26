@@ -4,6 +4,7 @@
 * Here some of the challenges we face are that How to mock the service and going further how to check using the service the API returns a certain type of API response and further there are 30 images present in it.
 
 **ImageListProvider.kt**
+
 ```kotlin
 class ImageListProvider(private val api: SpacingOutApi) {
   // Requests 30 images from the API
@@ -25,7 +26,7 @@ class ImageListProvider(private val api: SpacingOutApi) {
     deferredImages.map { it.await() }
   }
 }
-``
+```
 
 **SpacingOutApi.kt**
 ```kotlin
