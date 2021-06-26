@@ -26,6 +26,7 @@ class ImageListProvider(private val api: SpacingOutApi) {
   }
 }
 ``
+
 **SpacingOutApi.kt**
 ```kotlin
 interface SpacingOutApi {
@@ -52,6 +53,7 @@ interface SpacingOutApi {
   suspend fun getEarthImagery(@Query("lon") longitude: Float, @Query("lat") latitude: Float): EarthImage
 }
 ```
+
 **Test**
 ```kotlin
 /**
