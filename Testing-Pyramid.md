@@ -8,4 +8,6 @@
 ### Types of tests from the testing pyramid
 * `Unit Test`-> This comprises the bulk of the testing, Here we test all the fundamental blocks.
 * `Integration Test`-> Here we test how the units interact with each other.
-* `EndToEnd Test or UI Test`-> Here there are few handful of tests that check how the whole system works.
+* `EndToEnd Test or UI Test`-> Here there are a few handful of tests that check how the whole system works.
+
+---- > *`First we write the `Unit tests` and that includes most of the building blocks of the code that include business logic `->` Then we write the integration tests that test the interaction between the logics `->`  Finally we perform the EndToEnd test that is used to check how the system works as a whole`*
