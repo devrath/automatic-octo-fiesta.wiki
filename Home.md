@@ -9,20 +9,11 @@ Welcome to the automatic-octo-fiesta wiki!
 | | [What is spying](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-spying) | | |
   
 
-| About MockK |
-| ------- |
-| [Official Website of MockK](https://mockk.io/ANDROID.html) |
-| [Checking if the function call in the view model is invoked](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-the-function-call-in-the-view-model-is-invoked) |
-| [Checking if a method in the API interface is called](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-a-method-in-the-API-interface-is-called) |
-| [Boilerplate code to make threading work on the coroutines in the mockK](https://github.com/devrath/automatic-octo-fiesta/wiki/Boiler-plate-code-to-make-threading-work-on-the-coroutines-in-the-mockK) |
-| [How to mock classes that are not built using the dependency injection principles](https://github.com/devrath/automatic-octo-fiesta/wiki/How-to-mock-classes-that-are-not-built-using-the-dependency-injection-principles) |
-
-
-| Espresso |
-| ------- |
-| [Espresso concepts](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts) |
-| [Annotations in espresso](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso) |
-| [Espresso Settings](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-settings) |
-| [Espresso Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Cheat-sheet) |
-| [Hamcrest Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Hamcrest-Cheat-sheet) |
-| [Espresso test Recorder](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Test-Recorder) |
+| About MockK | Espresso |
+| ------- | ------- |
+| [Official Website of MockK](https://mockk.io/ANDROID.html) | [Espresso concepts](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-concepts) |
+| [Checking if the function call in the view model is invoked](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-the-function-call-in-the-view-model-is-invoked) | [Annotations in espresso](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-in-espresso) |
+| [Checking if a method in the API interface is called](https://github.com/devrath/automatic-octo-fiesta/wiki/Checking-if-a-method-in-the-API-interface-is-called) | [Espresso Settings](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-settings) |
+| [Boilerplate code to make threading work on the coroutines in the mockK](https://github.com/devrath/automatic-octo-fiesta/wiki/Boiler-plate-code-to-make-threading-work-on-the-coroutines-in-the-mockK) | [Espresso Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Cheat-sheet) |
+| [How to mock classes that are not built using the dependency injection principles](https://github.com/devrath/automatic-octo-fiesta/wiki/How-to-mock-classes-that-are-not-built-using-the-dependency-injection-principles) | [Hamcrest Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Hamcrest-Cheat-sheet) |
+| | [Espresso test Recorder](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Test-Recorder) | 
