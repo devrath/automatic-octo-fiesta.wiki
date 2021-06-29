@@ -14,4 +14,8 @@
 
 ## Robot Pattern
 * This pattern exposes an API that separates what and the how.
+
+## Advantages of Robot Pattern
+* Test cases are more readable.
+* The entire logic is encapsulated in a separate place, so if the UI changes then we just need to modify the test case in one place.
  
