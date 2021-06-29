@@ -1,5 +1,20 @@
 Welcome to the automatic-octo-fiesta wiki!
 
+## Applications
+
+### *`RecepieApp`*
+
+`Description`: In this application, There are some recipes in assets, we need to parse the recipes and display in a list view and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favourite and store the selection in shared preferences.
+
+* In this application, we learn how to use the espresso tool both in Instrumentation and unit test
+* How to set up a custom test runner
+* How to use the robot pattern
+* How to test function elements that involve context
+
+
+***
+
+
 | About Unit Testing | Test doubles | Templates in test | Robot Pattern |
 | ------- | ------- | ------- | -------- |
 | [Why testing is Essential](https://github.com/devrath/automatic-octo-fiesta/wiki/Why-testing-is-Essential) | [What is a test double, why we need it](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-a-test-double,-why-we-need-it) | [**`AAA-Templete`**](https://github.com/devrath/automatic-octo-fiesta/wiki/AAA-Templete) | [Robot Pattern](https://github.com/devrath/automatic-octo-fiesta/wiki/Robot-Pattern) |
