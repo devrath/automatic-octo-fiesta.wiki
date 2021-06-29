@@ -3,7 +3,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | Applications |
 | ------------ |
 | [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) |
-| [RobotPatternLoginFlow]() |
+| [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
 
 
 
