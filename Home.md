@@ -11,6 +11,10 @@ Welcome to the automatic-octo-fiesta wiki!
 * How to use the robot pattern
 * How to test function elements that involve context
 
+### *`RobotPatternLoginFlow`*
+
+`Description`: In this application we have a `login screen` that takes `email` and `password` as input, There are few validations present in it based on proper input of `user-name` and `password` the user is allowed to the home page. For these scenarios, we have written `robot-pattern` based test cases. 
+* Here we basically demonstrate how to use the `robot-pattern` for writing the test cases.
 
 ***
 
