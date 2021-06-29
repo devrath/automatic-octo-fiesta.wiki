@@ -1,22 +1,10 @@
 Welcome to the automatic-octo-fiesta wiki!
 
-## Applications
+| Applications |
+| ------------ |
+| [RecepieApp]() |
+| [RobotPatternLoginFlow]() |
 
-### *`RecepieApp`*
-
-`Description`: In this application, There are some recipes in assets, we need to parse the recipes and display in a list view and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favourite and store the selection in shared preferences.
-
-* In this application, we learn how to use the espresso tool both in Instrumentation and unit test
-* How to set up a custom test runner
-* How to use the robot pattern
-* How to test function elements that involve context
-
-### *`RobotPatternLoginFlow`*
-
-`Description`: In this application we have a `login screen` that takes `email` and `password` as input, There are few validations present in it based on proper input of `user-name` and `password` the user is allowed to the home page. For these scenarios, we have written `robot-pattern` based test cases. 
-* Here we basically demonstrate how to use the `robot-pattern` for writing the test cases.
-
-***
 
 
 | About Unit Testing | Test doubles | Templates in test | Test Patterns |
@@ -36,3 +24,22 @@ Welcome to the automatic-octo-fiesta wiki!
 | [Boilerplate code to make threading work on the coroutines in the mockK](https://github.com/devrath/automatic-octo-fiesta/wiki/Boiler-plate-code-to-make-threading-work-on-the-coroutines-in-the-mockK) | [Espresso Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Cheat-sheet) |
 | [How to mock classes that are not built using the dependency injection principles](https://github.com/devrath/automatic-octo-fiesta/wiki/How-to-mock-classes-that-are-not-built-using-the-dependency-injection-principles) | [Hamcrest Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Hamcrest-Cheat-sheet) |
 | | [Espresso test Recorder](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Test-Recorder) | 
+
+
+## Applications
+
+### *`RecepieApp`*
+
+`Description`: In this application, There are some recipes in assets, we need to parse the recipes and display in a list view and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favorite and store the selection in shared preferences.
+
+* In this application, we learn how to use the espresso tool both in Instrumentation and unit test
+* How to set up a custom test runner
+* How to use the robot pattern
+* How to test function elements that involve context
+
+### *`RobotPatternLoginFlow`*
+
+`Description`: In this application we have a `login screen` that takes `email` and `password` as input, There are few validations present in it based on proper input of `user-name` and `password` the user is allowed to the home page. For these scenarios, we have written `robot-pattern` based test cases. 
+* Here we basically demonstrate how to use the `robot-pattern` for writing the test cases.
+
+***
