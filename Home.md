@@ -4,6 +4,8 @@ Welcome to the automatic-octo-fiesta wiki!
 | ------------ |
 | [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) |
 | [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
+| [MovieGridFakeTestDemo]() |
+
 
 
 
@@ -39,7 +41,10 @@ Welcome to the automatic-octo-fiesta wiki!
 
 ### *`RobotPatternLoginFlow`*
 
-`Description`: In this application we have a `login screen` that takes `email` and `password` as input, There are few validations present in it based on proper input of `user-name` and `password` the user is allowed to the home page. For these scenarios, we have written `robot-pattern` based test cases. 
+`Description`: In this application, we have a `login screen` that takes `email` and `password` as input, There are few validations present in it based on proper input of `user-name` and `password` the user is allowed to the home page. For these scenarios, we have written `robot-pattern` based test cases. 
 * Here we basically demonstrate how to use the `robot-pattern` for writing the test cases.
+
+### *`MovieGridFakeTestDemo`*
+`Description`: In this application, We are listing the list of movies in a grid view by fetching it from the server. We will be using the concept of fakes to demonstrate how to use unit testing for testing the service layers
 
 ***
