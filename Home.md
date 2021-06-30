@@ -7,9 +7,9 @@ Welcome to the automatic-octo-fiesta wiki!
 
 
 
-| About Unit Testing | Test doubles | Templates in test | Test Patterns |
-| ------- | ------- | ------- | -------- |
-| [Why testing is Essential](https://github.com/devrath/automatic-octo-fiesta/wiki/Why-testing-is-Essential) | [What is a test double, why we need it](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-a-test-double,-why-we-need-it) | [**`AAA-Templete`**](https://github.com/devrath/automatic-octo-fiesta/wiki/AAA-Templete) | [Robot Pattern](https://github.com/devrath/automatic-octo-fiesta/wiki/Robot-Pattern) |
+| About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
+| ------- | ------- | ------- | -------- | -------- |
+| [Why testing is Essential](https://github.com/devrath/automatic-octo-fiesta/wiki/Why-testing-is-Essential) | [What is a test double, why we need it](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-a-test-double,-why-we-need-it) | [**`AAA-Templete`**](https://github.com/devrath/automatic-octo-fiesta/wiki/AAA-Templete) | [Robot Pattern](https://github.com/devrath/automatic-octo-fiesta/wiki/Robot-Pattern) | [JaCoCo](https://github.com/devrath/automatic-octo-fiesta/wiki/JaCoCo) |
 | [Testing Pyramid](https://github.com/devrath/automatic-octo-fiesta/wiki/Testing-Pyramid) | [What is mock](https://github.com/devrath/automatic-octo-fiesta/wiki/What-are-mocks) | | |
 | [Segregating the tests in android](https://github.com/devrath/automatic-octo-fiesta/wiki/Segregating-the-tests-in-android) | [What is stub](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-stub) | | |
 | | [What is fake](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-fake) | | |
