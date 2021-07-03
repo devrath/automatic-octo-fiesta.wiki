@@ -48,3 +48,19 @@ class CoroutineTestRule(val testDispatcher: TestCoroutineDispatcher = TestCorout
     }
 }
 ```
+* Above rule takes care of watching the tests `starting` and the `finishing`.
+* There is a reference to `testDispatcher`.
+* As the tests start and finish, this replaces `Dispatchers.Main` with our `testDispatcher`.
+
+### `Applying the coroutineTestRule`
+
+```kotlin
+@ExperimentalCoroutinesApi
+class HeavyWorkerTest {
+    
+    @get:Rule
+    var coroutinesTestRule = CoroutineTestRule()
+
+    // Some tests written
+}
+```
