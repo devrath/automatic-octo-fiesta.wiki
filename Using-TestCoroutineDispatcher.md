@@ -18,7 +18,7 @@ class TestCoroutineDispatcher : CoroutineDispatcher, Delay, DelayController
 | [Set up the gradle]() |
 | [Defining the coroutineTestRule]() |
 | [Applying the coroutineTestRule]() |
-| [Define a sample heavy operation() |
+| [Define a sample heavy operation]() |
 | [Possible options to take for unit testing]() |
 
 
