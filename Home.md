@@ -11,6 +11,11 @@ Welcome to the automatic-octo-fiesta wiki!
 | [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) |
 | [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) |
 
+| Testing Coroutines |
+| ------------------ |
+| [Using runBlockingTest](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-runBlockingTest) |
+| [Using TestCoroutineDispatcher](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher) |
+
 
 | About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
 | ------- | ------- | ------- | -------- | -------- |
