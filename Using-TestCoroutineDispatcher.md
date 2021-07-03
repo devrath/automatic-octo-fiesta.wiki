@@ -13,6 +13,15 @@ class TestCoroutineDispatcher : CoroutineDispatcher, Delay, DelayController
 * Most important thing to remember here is, to understand how to build a coroutine in unit test and when executing that coroutine in the unit test, we need to understand how to wait for all the jobs in the unit test to complete before completing the test function.
 * Next in the task is we want to run our tests as fast as possible without waiting for the delay in coroutines to finish.
 
+| **`Steps in performing the unit testing`** |
+| ------------------------------------------ |
+| [Set up the gradle]() |
+| [Defining the coroutineTestRule]() |
+| [Applying the coroutineTestRule]() |
+| [Define a sample heavy operation() |
+| [Possible options to take for unit testing]() |
+
+
 ### `Gradle`
 ```gradle
 ext {
