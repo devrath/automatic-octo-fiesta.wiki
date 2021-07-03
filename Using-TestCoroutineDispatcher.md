@@ -8,3 +8,43 @@ class TestCoroutineDispatcher : CoroutineDispatcher, Delay, DelayController
 * By default `testCoroutineDispatcher` is immediate meaning any tasks that are scheduled to run immediately is executed immediately 
 * If there is a delay the virtual clock is advanced by the amount of delay involved.
 
+## How to Unit Test a suspend function
+* Coroutines provides an easy way and elegant way of executing the asynchronous code. But sometimes coroutines are hard to unit test.
+* Most important thing to remember here is, to understand how to build a coroutine in unit test and when executing that coroutine in the unit test, we need to understand how to wait for all the jobs in the unit test to complete before completing the test function.
+* Next in the task is we want to run our tests as fast as possible without waiting for the delay in coroutines to finish.
+
+### `Gradle`
+```gradle
+ext {
+    coroutines = "1.3.1"
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:$coroutines"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:$coroutines"
+
+    // testImplementation for pure JVM unit tests
+    testImplementation "org.jetbrains.kotlinx:kotlinx-coroutines-test:$coroutines"
+
+    // androidTestImplementation for Android instrumentation tests
+    androidTestImplementation "org.jetbrains.kotlinx:kotlinx-coroutines-test:$coroutines"
+}
+```
+### `Defining the coroutineTestRule`
+* This class extends TextWatcher
+* Define it in the util package in the `test` folder
+```kotlin
+@ExperimentalCoroutinesApi
+class CoroutineTestRule(val testDispatcher: TestCoroutineDispatcher = TestCoroutineDispatcher()) : TestWatcher() {
+    override fun starting(description: Description?) {
+        super.starting(description)
+        Dispatchers.setMain(testDispatcher)
+    }
+
+    override fun finished(description: Description?) {
+        super.finished(description)
+        Dispatchers.resetMain()
+        testDispatcher.cleanupTestCoroutines()
+    }
+}
+```
