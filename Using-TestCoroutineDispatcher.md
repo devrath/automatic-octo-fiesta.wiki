@@ -147,3 +147,97 @@ fun useRunBlockingTest() = runBlockingTest {
 * We shall explain in the section below 
 
 ### `Best approach of testing suspending functions explained`
+
+* **Consider the code snippet**
+```kotlin
+suspend fun heavyOperation(): Long {
+    return withContext(Dispatchers.Default) {
+        return@withContext doHardMaths()
+    }
+}
+```
+* Above snippet `Dispatchers.Default` is hardcoded here. 
+* We cannot provide the alternative dispatcher during the unit testing.
+* Providing the alternate dispatcher during the unit testing is exactly what we need.
+* Due to this we need to inject the dispatcher into the production code.
+* In the mentioned sample, we have just provided the `Dispatcher.Default`, But we might encounter other dispatchers in other scenarios
+* So let's define a common interface that has a reference to all the dispatchers.
+```kotlin
+interface DispatcherProvider {
+    fun main(): CoroutineDispatcher = Dispatchers.Main
+    fun default(): CoroutineDispatcher = Dispatchers.Default
+    fun io(): CoroutineDispatcher = Dispatchers.IO
+    fun unconfined(): CoroutineDispatcher = Dispatchers.Unconfined
+}
+```
+* Let's have an implementation of the interface which we use in our code
+```kotlin
+class DefaultDispatcherProvider : DispatcherProvider
+```
+* Let's see how the `DefaultDispatcherProvider` is injected in the existing production code
+```kotlin
+class HeavyWorker(private val dispatchers: DispatcherProvider = DefaultDispatcherProvider()) {
+    suspend fun heavyOperation(): Long {
+        return withContext(dispatchers.default()) {
+            delay(30_000)
+            return@withContext doHardMaths()
+        }
+    }
+}
+```
+* Now let's define the unit test case 
+```kotlin
+ val testDispatcherProvider = object : DispatcherProvider {
+    override fun default(): CoroutineDispatcher = testDispatcher
+    override fun io(): CoroutineDispatcher = testDispatcher
+    override fun main(): CoroutineDispatcher = testDispatcher
+    override fun unconfined(): CoroutineDispatcher = testDispatcher
+}
+```
+* We can modify our earlier rule as follows
+```kotlin
+@ExperimentalCoroutinesApi
+class CoroutineTestRule(val testDispatcher: TestCoroutineDispatcher = TestCoroutineDispatcher()) : TestWatcher() {
+
+    val testDispatcherProvider = object : DispatcherProvider {
+        override fun default(): CoroutineDispatcher = testDispatcher
+        override fun io(): CoroutineDispatcher = testDispatcher
+        override fun main(): CoroutineDispatcher = testDispatcher
+        override fun unconfined(): CoroutineDispatcher = testDispatcher
+    }
+
+    override fun starting(description: Description?) {
+        super.starting(description)
+        Dispatchers.setMain(testDispatcher)
+    }
+
+    override fun finished(description: Description?) {
+        super.finished(description)
+        Dispatchers.resetMain()
+        testDispatcher.cleanupTestCoroutines()
+    }
+}
+```
+* Final test case of ours is modified as follows 
+```kotlin
+@ExperimentalCoroutinesApi
+class HeavyWorkerTest {
+
+    @get:Rule
+    var coroutinesTestRule = CoroutineTestRule()
+
+    @Test
+    fun useTestCoroutineDispatcherRunBlockingTest() = coroutinesTestRule.testDispatcher.runBlockingTest {
+        val heavyWorker = HeavyWorker(coroutinesTestRule.testDispatcherProvider)
+        val expected = 666666671666
+        val result = heavyWorker.heavyOperation()
+        assertEquals(expected, result)
+    }
+
+}
+```
+* We use `runBlockingTest` that we obtain from the `TestCoroutineDispatcher`, which is inside the `CoroutineTestRule`.
+* We pass the `testDispatcherProvider` from inside the `CoroutineTestRule` to the HeavyWorker’s constructor.
+* The test passes and It doesn’t wait for the 50s for the delay to finish! 
+* Using `TestCoroutineDispatcher.runBlockingTest` as our coroutine builder, and injecting the test dispatcher, allows us full control over the coroutine jobs created when unit testing.
+* It allows us to achieve the reliability we need, combined with the speed in not having to wait for delays to end.
