@@ -75,6 +75,27 @@ class HeavyWorkerTest {
 ```
 
 ### `Define a sample-heavy operation`
+* `Heavy Worker` class has a suspend function `heavyOperation()` that does the heavy lifting. 
+* We should try to write a test function for this that is testable and executes quickly.
 
+```kotlin
+class HeavyWorker {
+
+    suspend fun heavyOperation(): Long {
+        return withContext(Dispatchers.Default) {
+            return@withContext doHardMaths()
+        }
+    }
+
+    // waste some CPU cycles
+    private fun doHardMaths(): Long {
+        var count = 0.0
+        for (i in 1..100_000_000) {
+            count += sqrt(i.toDouble())
+        }
+        return count.toLong()
+    }
+}
+```
 
 ### `Possible options to take for unit testing`
