@@ -18,8 +18,8 @@ class TestCoroutineDispatcher : CoroutineDispatcher, Delay, DelayController
 | [Set up the gradle](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#gradle) |
 | [Defining the coroutineTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#defining-the-coroutinetestrule) |
 | [Applying the coroutineTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#applying-the-coroutinetestrule) |
-| [Define a sample-heavy operation]() |
-| [Possible options to take for unit testing]() |
+| [Define a sample-heavy operation](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#define-a-sample-heavy-operation) |
+| [Possible options to take for unit testing](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#possible-options-to-take-for-unit-testing) |
 
 
 ### `Gradle`
