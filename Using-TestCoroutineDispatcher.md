@@ -20,6 +20,7 @@ class TestCoroutineDispatcher : CoroutineDispatcher, Delay, DelayController
 | [Applying the coroutineTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#applying-the-coroutinetestrule) |
 | [Define a sample-heavy operation](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#define-a-sample-heavy-operation) |
 | [Possible options to take for unit testing](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher#possible-options-to-take-for-unit-testing) |
+| [Best approach of testing suspending functions explained]() |
 
 
 ### `Gradle`
@@ -145,3 +146,4 @@ fun useRunBlockingTest() = runBlockingTest {
 * This is the same as `runBlockingTest` but an additional add-on here is we provide the dispatcher during the unit test in place of what is being used in the production code.
 * We shall explain in the section below 
 
+### Best approach of testing suspending functions explained
