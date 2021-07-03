@@ -9,6 +9,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | Rules used in testing |
 | ------------ |
 | [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) |
+| [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) |
 
 
 | About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
@@ -34,7 +35,7 @@ Welcome to the automatic-octo-fiesta wiki!
 
 ### *`RecepieApp`*
 
-`Description`: In this application, There are some recipes in assets, we need to parse the recipes and display in a list view and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favorite and store the selection in shared preferences.
+`Description`: In this application, There are some recipes in assets, we need to parse the recipes and display them in a list view, and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favorite and store the selection in shared preferences.
 
 * In this application, we learn how to use the espresso tool both in Instrumentation and unit test
 * How to set up a custom test runner
