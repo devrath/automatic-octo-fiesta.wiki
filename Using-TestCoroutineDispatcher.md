@@ -99,3 +99,49 @@ class HeavyWorker {
 ```
 
 ### `Possible options to take for unit testing`
+* We have three options to choose for testing the suspend function 
+  * `kotlinx.coroutines.runBlocking ❌`
+  * `kotlinx.coroutines.test.runBlockingTest ❌`
+  * `kotlinx.coroutines.test.TestCoroutineDispatcher.runBlockingTest`
+
+
+**when using `kotlinx.coroutines.runBlocking`**
+```kotlin
+@Test
+fun `testing using the run blocking`() {
+   val heavyWorker = HeavyWorker()
+   val expected = 666666671666
+   val result = heavyWorker.heavyOperation()
+   assertEquals(expected, result)
+}
+```
+---> This will pass for sure but it will take time to pass .... But most importantly it passes.
+Say the function we are testing has an additional delay of say 50 seconds 
+```kotlin
+suspend fun heavyOperation(): Long {
+    return withContext(Dispatchers.Default) {
+        delay(50_000) // ----------------------------- > Here is the delay 
+        return@withContext doHardMaths()
+    }
+}
+```
+---> Being said it passes but the test will wait for `50_000` delay and then finishes, it's like adding overhead on top of an existing thing
+
+**when using `kotlinx.coroutines.test.runBlockingTest`**
+```kotlin
+@Test
+fun useRunBlockingTest() = runBlockingTest {
+    val heavyWorker = HeavyWorker()
+    val expected = 666666671666
+    val result = heavyWorker.heavyOperation()
+    assertEquals(expected, result)
+}
+```
+* `runBlockingTest` was introduced as a newer coroutine builder than `runBlocking`
+* But test still fails with exception `java.lang.IllegalStateException: This job has not completed yet`
+* This happened because the test finished before the `SUT` has finished execution. 
+
+**when using `kotlinx.coroutines.test.TestCoroutineDispatcher.runBlockingTest`** --- > **This is the best approach available**
+* This is the same as `runBlockingTest` but an additional add-on here is we provide the dispatcher during the unit test in place of what is being used in the production code.
+* We shall explain in the section below 
+
