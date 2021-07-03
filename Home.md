@@ -6,7 +6,9 @@ Welcome to the automatic-octo-fiesta wiki!
 | [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
 | [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) |
 
-
+| Rules used in testing |
+| ------------ |
+| [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) |
 
 
 | About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
