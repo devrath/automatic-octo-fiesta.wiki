@@ -146,4 +146,4 @@ fun useRunBlockingTest() = runBlockingTest {
 * This is the same as `runBlockingTest` but an additional add-on here is we provide the dispatcher during the unit test in place of what is being used in the production code.
 * We shall explain in the section below 
 
-### Best approach of testing suspending functions explained
+### `Best approach of testing suspending functions explained`
