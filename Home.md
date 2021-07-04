@@ -6,6 +6,12 @@ Welcome to the automatic-octo-fiesta wiki!
 | [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
 | [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) |
 
+
+| **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
+| --------------------- | ----------- | ------------------------------|
+| Google fluent assertions | `Truth - Fluent assertions for Java and Android` | [website](https://truth.dev/) |
+
+
 | About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
 | ------- | ------- | ------- | -------- | -------- |
 | [Why testing is Essential](https://github.com/devrath/automatic-octo-fiesta/wiki/Why-testing-is-Essential) | [What is a test double, why we need it](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-a-test-double,-why-we-need-it) | [**`AAA-Templete`**](https://github.com/devrath/automatic-octo-fiesta/wiki/AAA-Templete) | [Robot Pattern](https://github.com/devrath/automatic-octo-fiesta/wiki/Robot-Pattern) | [JaCoCo](https://github.com/devrath/automatic-octo-fiesta/wiki/JaCoCo) |
