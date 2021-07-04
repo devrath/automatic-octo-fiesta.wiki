@@ -9,7 +9,9 @@ Welcome to the automatic-octo-fiesta wiki!
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
 | --------------------- | ----------- | ------------------------------|
-| Google fluent assertions | `Truth - Fluent assertions for Java and Android` | [website](https://truth.dev/) |
+| **Google fluent assertions** | `Truth - Fluent assertions for Java and Android` | [website](https://truth.dev/) |
+| **MockWebServer** | `This is used to simulate the remote API locally for instrumentation tests` | [website](https://github.com/square/okhttp/tree/master/mockwebserver) |
+| **MockK** | `Helpful for writing unit tests similar to espresso with pure kotlin based DSL` | [website](https://mockk.io/ANDROID.html) |
 
 
 | About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
