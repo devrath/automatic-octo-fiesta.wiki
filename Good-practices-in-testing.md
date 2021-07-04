@@ -12,3 +12,7 @@
 ### `Prevention of certain tests`
 * Certain tests sometimes fail and sometimes pass, Such tests are called flaky tests.
 * Best way to achieve this is, Always keep each test independent of others.
+
+### `How many test cases should we actually write`
+* Writing test cases is time-consuming and time invested in a real-world project corresponds directly proportional to money.
+* We should write as few tests as possible but this little number of test cases must cover all the important scenarios.
