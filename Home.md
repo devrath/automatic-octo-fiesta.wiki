@@ -16,7 +16,7 @@ Welcome to the automatic-octo-fiesta wiki!
 
 | Rules used in testing | Testing Coroutines | Using local server |
 | ------------ | ------------------ | ------------------ |
-| [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) | [Using runBlockingTest](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-runBlockingTest) |
+| [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) | [Using runBlockingTest](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-runBlockingTest) | [MockWebServer](https://github.com/devrath/automatic-octo-fiesta/wiki/MockWebServer-for-instrumentation-tests) |
 | [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) | [Using TestCoroutineDispatcher](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher) |  
 
 | About MockK | Espresso |
@@ -47,5 +47,6 @@ Welcome to the automatic-octo-fiesta wiki!
 
 ### *`MovieGridFakeTestDemo`*
 `Description`: In this application, We are listing the list of movies in a grid view by fetching it from the server. We will be using the concept of fakes to demonstrate how to use unit testing for testing the service layers
+* Here we are using the mock server from espresso to run an instrumentation test. This is helpful to run tests without having a dependency on the external server.
 
 ***
