@@ -6,17 +6,6 @@ Welcome to the automatic-octo-fiesta wiki!
 | [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
 | [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) |
 
-| Rules used in testing |
-| ------------ |
-| [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) |
-| [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) |
-
-| Testing Coroutines |
-| ------------------ |
-| [Using runBlockingTest](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-runBlockingTest) |
-| [Using TestCoroutineDispatcher](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher) |
-
-
 | About Unit Testing | Test doubles | Templates in test | Test Patterns | Code coverage |
 | ------- | ------- | ------- | -------- | -------- |
 | [Why testing is Essential](https://github.com/devrath/automatic-octo-fiesta/wiki/Why-testing-is-Essential) | [What is a test double, why we need it](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-a-test-double,-why-we-need-it) | [**`AAA-Templete`**](https://github.com/devrath/automatic-octo-fiesta/wiki/AAA-Templete) | [Robot Pattern](https://github.com/devrath/automatic-octo-fiesta/wiki/Robot-Pattern) | [JaCoCo](https://github.com/devrath/automatic-octo-fiesta/wiki/JaCoCo) |
@@ -24,7 +13,11 @@ Welcome to the automatic-octo-fiesta wiki!
 | [Segregating the tests in android](https://github.com/devrath/automatic-octo-fiesta/wiki/Segregating-the-tests-in-android) | [What is stub](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-stub) | | |
 | | [What is fake](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-fake) | | |
 | | [What is spying](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-spying) | | |
-  
+
+| Rules used in testing | Testing Coroutines | Using local server |
+| ------------ | ------------------ | ------------------ |
+| [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) | [Using runBlockingTest](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-runBlockingTest) |
+| [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) | [Using TestCoroutineDispatcher](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher) |  
 
 | About MockK | Espresso |
 | ------- | ------- |
