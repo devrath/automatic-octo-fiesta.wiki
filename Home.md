@@ -5,6 +5,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) |
 | [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
 | [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) |
+| [UserRegistration](https://github.com/devrath/automatic-octo-fiesta/wiki#userregistration) |
 
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
