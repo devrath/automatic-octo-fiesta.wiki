@@ -57,4 +57,9 @@ Welcome to the automatic-octo-fiesta wiki!
 `Description`: In this application, We are listing the list of movies in a grid view by fetching it from the server. We will be using the concept of fakes to demonstrate how to use unit testing for testing the service layers
 * Here we are using the mock server from espresso to run an instrumentation test. This is helpful to run tests without having a dependency on the external server.
 
+### *`UserRegistration`*
+`Description`: In this application, we are unit testing a form and we have a certain number of validations for successful registration. There is no UI for this but their util file for which we are writing the unit test cases here.
+* We have used the google truth assertions for checking our assertions.
+
+
 ***
