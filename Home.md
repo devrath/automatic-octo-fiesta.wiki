@@ -21,7 +21,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | [Testing Pyramid](https://github.com/devrath/automatic-octo-fiesta/wiki/Testing-Pyramid) | [What is mock](https://github.com/devrath/automatic-octo-fiesta/wiki/What-are-mocks) | | |
 | [Segregating the tests in android](https://github.com/devrath/automatic-octo-fiesta/wiki/Segregating-the-tests-in-android) | [What is stub](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-stub) | | |
 | [Good practices in testing](https://github.com/devrath/automatic-octo-fiesta/wiki/Good-practices-in-testing) | [What is fake](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-fake) | | |
-| | [What is spying](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-spying) | | |
+| [Annotations Explained](https://github.com/devrath/automatic-octo-fiesta/wiki/Annotations-Explained) | [What is spying](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-spying) | | |
 
 | Rules used in testing | Testing Coroutines | Using local server |
 | ------------ | ------------------ | ------------------ |
