@@ -14,6 +14,10 @@ private lateinit var database : ShoppingItemDatabase = Room.inMemoryDatabaseBuil
 * `ApplicationProvider.getApplicationContext()` -> Context of the application
 * `.allowMainThreadQueries()` -> This allows us to execute the queries in main thread. By default, the room database queries run in the background thread. But due to this feature, causes issues in writing test cases since asynchronous threads are hard to control and may result in flaky tests, due to this we explicitly want the thread to run in the main thread.
 
+## Using `runBlockingTest` to execute a test 
+* This is required to execute the coroutines in the main thread
+* We can use `runBlocking` but `runBlockingTest` is an optimized way for the test cases. The importance here is that whenever there is a `delay` explicitly in co-routines this `runBlockingTest` will skip it so that the tests execute faster.  
+
 ## `Backbone of test`
 
 ```kotlin
