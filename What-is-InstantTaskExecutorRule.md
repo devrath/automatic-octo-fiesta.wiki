@@ -15,3 +15,4 @@ val instantTaskExecutorRule = InstantTaskExecutorRule()
 ## More information
 * This rule swaps the background executor used by the architecture components with a different one that executes each task synchronously.
 * This is very important when writing the unit tests
+* Basically, it helps to execute tests one after another in a single thread all at once
