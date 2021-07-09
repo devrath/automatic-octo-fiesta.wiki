@@ -1,11 +1,10 @@
 Welcome to the automatic-octo-fiesta wiki!
 
-| Applications |
-| ------------ |
-| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) |
-| [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) |
-| [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) |
-| [UserRegistration](https://github.com/devrath/automatic-octo-fiesta/wiki#userregistration) |
+| Applications | Architecture used |
+| ------------ | ----------------- |
+| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) | |
+| [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) | MVP |
+| [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) | Clean Architecture |
 
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
