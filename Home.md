@@ -44,10 +44,10 @@ Welcome to the automatic-octo-fiesta wiki!
 
 `Description`: In this application, There are some recipes in assets, we need to parse the recipes and display them in a list view, and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favorite and store the selection in shared preferences.
 
-* In this application, we learn how to use the espresso tool both in Instrumentation and unit test
-* How to set up a custom test runner
-* How to use the robot pattern
-* How to test function elements that involve context
+* Using espresso tool both in *Instrumentation test* and *unit test*
+* Setting *custom test runner*, This is useful in switching the mode of storing the key/value pairs for shared preferences
+* Using *robot pattern* - > Useful in separating what from how while writing the tests
+* Testing elements that involve *context* -> How to test the functions that use context
 
 ### *`RobotPatternLoginFlow`*
 
@@ -57,10 +57,5 @@ Welcome to the automatic-octo-fiesta wiki!
 ### *`MovieGridFakeTestDemo`*
 `Description`: In this application, We are listing the list of movies in a grid view by fetching it from the server. We will be using the concept of fakes to demonstrate how to use unit testing for testing the service layers
 * Here we are using the mock server from espresso to run an instrumentation test. This is helpful to run tests without having a dependency on the external server.
-
-### *`UserRegistration`*
-`Description`: In this application, we are unit testing a form and we have a certain number of validations for successful registration. There is no UI for this but their util file for which we are writing the unit test cases here.
-* We have used the google truth assertions for checking our assertions.
-
 
 ***
