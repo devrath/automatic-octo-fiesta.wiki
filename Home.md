@@ -47,7 +47,7 @@ Welcome to the automatic-octo-fiesta wiki!
 * Using *robot pattern* - > Useful in separating what from how while writing the tests
 * Testing elements that involve *context* -> How to test the functions that use context
 
-### *`MovieGridFakeTestDemo`*
+### *`ImdbMoviesApp`*
 **`Correct credentials`**: name: `mail@example.com`, password: `pass`
 
 **`Description`**: In the login screen we are performing the validations on login, if the user enters wrong credentials appropriate message is displayed in the dialog **`->`** If the user enters correct credentials we launch a profile screen **`->`** The profile screen has my movies button **`->`** on click of my movies, we show the list of movies retrieved from the server
