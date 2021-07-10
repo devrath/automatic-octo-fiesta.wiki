@@ -3,7 +3,6 @@ Welcome to the automatic-octo-fiesta wiki!
 | Applications | Architecture used |
 | ------------ | ----------------- |
 | [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) | |
-| [RobotPatternLoginFlow](https://github.com/devrath/automatic-octo-fiesta/wiki#robotpatternloginflow) | MVP |
 | [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) | Clean Architecture |
 
 
@@ -47,11 +46,6 @@ Welcome to the automatic-octo-fiesta wiki!
 * Setting *custom test runner*, This is useful in switching the mode of storing the key/value pairs for shared preferences
 * Using *robot pattern* - > Useful in separating what from how while writing the tests
 * Testing elements that involve *context* -> How to test the functions that use context
-
-### *`RobotPatternLoginFlow`*
-
-`Description`: In this application, we have a `login screen` that takes `email` and `password` as input, There are few validations present in it based on proper input of `user-name` and `password` the user is allowed to the home page. For these scenarios, we have written `robot-pattern` based test cases. 
-* Here we basically demonstrate how to use the `robot-pattern` for writing the test cases.
 
 ### *`MovieGridFakeTestDemo`*
 **`Correct credentials`**: name: `mail@example.com`, password: `pass`
