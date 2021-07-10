@@ -3,7 +3,7 @@ Welcome to the automatic-octo-fiesta wiki!
 | Applications | Architecture used |
 | ------------ | ----------------- |
 | [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) | |
-| [MovieGridFakeTestDemo](https://github.com/devrath/automatic-octo-fiesta/wiki#moviegridfaketestdemo) | Clean Architecture |
+| [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki#imdbmoviesapp) | Clean Architecture |
 
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
