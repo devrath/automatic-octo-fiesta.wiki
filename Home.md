@@ -4,8 +4,8 @@ Welcome to the automatic-octo-fiesta wiki!
 | Applications | Architecture used | Source code |
 | ------------ | ----------------- | ----------- |
 | [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp) | Clean Architecture | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/ImdbMoviesApp) |
-| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---RecepieApp) | | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/RecepieApp) |
-| [ShoppingApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp) | MvvM Architecture | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/ShoppingList) |
+| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/RecepieApp) | | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/RecepieApp) |
+| [ShoppingApp](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/ShoppingList) | MvvM Architecture | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/ShoppingList) |
 
 
 
