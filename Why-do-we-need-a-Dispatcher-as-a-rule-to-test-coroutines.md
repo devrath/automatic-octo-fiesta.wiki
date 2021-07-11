@@ -22,3 +22,24 @@ class MainCoroutineRule(
 }
 * Here in the `starting(..)` method we replace our main dispatcher with the test dispatcher.
 * In the `finished(..)` method before we complete we clean up the co-routines if any are running and replace the test dispatcher again with the main dispatcher.
+* Usage of the rule
+
+```kotlin
+@ExperimentalCoroutinesApi
+class ShoppingViewModelTest {
+
+    @get:Rule
+    var instantTaskExecutorRule = InstantTaskExecutorRule()
+
+    @get:Rule
+    var mainCoroutineRule = MainCoroutineRule()
+
+    @Test
+    fun `someTestCase`() {
+      // Test case 
+    }
+
+}
+```
+* Rule will apply to all the test cases
+
