@@ -1,12 +1,11 @@
 Welcome to the automatic-octo-fiesta wiki!
 
 
-| Applications | Architecture used | Source code |
-| ------------ | ----------------- | ----------- |
-| [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp) | Clean Architecture | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/ImdbMoviesApp) |
-| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/RecepieApp) | | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/RecepieApp) |
-| [ShoppingApp](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/ShoppingList) | MvvM Architecture | [*Check here*](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/ShoppingList) |
-
+| Applications | Architecture used |
+| ------------ | ----------------- |
+| [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp) | Clean Architecture |
+| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/RecepieApp) |
+| [ShoppingApp](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/ShoppingList) | MvvM Architecture |
 
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
