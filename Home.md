@@ -1,11 +1,18 @@
 Welcome to the automatic-octo-fiesta wiki!
 
+# Our Demo Application
+* **[ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp)**
+* **Architecture Used**:  Clean Architecture 
 
-| Applications | Architecture used |
-| ------------ | ----------------- |
-| [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp) | Clean Architecture |
+***
+
+| Case Studies |
+| ------------ |
+| [MockKApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application-MockKApp) |
 | [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---RecepieApp) |
-| [ShoppingApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp) | MvvM Architecture |
+| [ShoppingApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp) |
+
+***
 
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
