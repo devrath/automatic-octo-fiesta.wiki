@@ -6,6 +6,14 @@
 
 ## `Wrapping the live data in the Util Event class`
 
+**code snippet**
+```kotlin
+private val _images = MutableLiveData<Event<Resource<ImageResponse>>>()
+val images: LiveData<Event<Resource<ImageResponse>>> = _images
+```
+
+
+
 ## `Declaring live data observable in the view model`
 * When we are creating an observable source like `live data` or `flow` we need to give the ability to modify the live data by the components inside the ViewModel. Then expose a variable for outside so it can be observed.
 * Thus mutable state is for the view model since only the view model should modify it, thus it's private.
