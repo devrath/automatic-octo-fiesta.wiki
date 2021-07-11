@@ -27,7 +27,8 @@ Welcome to the automatic-octo-fiesta wiki!
 | Rules used in testing | Testing Coroutines | Using local server | Local DB |
 | ------------ | ------------------ | ------------------ | ------------------------------ |
 | [What is InstantTaskExecutorRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-InstantTaskExecutorRule) | [Using runBlockingTest](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-runBlockingTest) | [MockWebServer](https://github.com/devrath/automatic-octo-fiesta/wiki/MockWebServer-for-instrumentation-tests) | [Unit tests on RoomDB](https://github.com/devrath/automatic-octo-fiesta/wiki/Unit-tests-on-RoomDB) |
-| [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) | [Using TestCoroutineDispatcher](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher) |  
+| [What is ActivityTestRule](https://github.com/devrath/automatic-octo-fiesta/wiki/What-is-ActivityTestRule) | [Using TestCoroutineDispatcher](https://github.com/devrath/automatic-octo-fiesta/wiki/Using-TestCoroutineDispatcher) | 
+| | [Why do we need a Dispatcher as a rule to test coroutines](https://github.com/devrath/automatic-octo-fiesta/wiki/Why-do-we-need-a-Dispatcher-as-a-rule-to-test-coroutines) | | |  
 
 | About MockK | Espresso |
 | ------- | ------- |
