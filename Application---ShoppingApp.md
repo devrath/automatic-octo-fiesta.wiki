@@ -1,7 +1,7 @@
 | **`Contents-and-observations`** |
 | -------------- |
 | [Wrapping the live data in the Util Event class](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#wrapping-the-live-data-in-the-util-event-class) |
-| [Declaring live data observable in view model]() |
+| [Declaring live data observable in view model](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#declaring-live-data-observable-in-the-view-model) |
 | [Creating a Fake repository](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#creating-a-fake-repository) |
 
 ## `Wrapping the live data in the Util Event class`
