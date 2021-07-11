@@ -8,6 +8,8 @@
 ## Using the Resource util class to relay data from the repository to view-model
 
 
+***
+
 ## `Wrapping the live data in the Util Event class`
 * This is very useful in case of handling the live data. 
 * We make the network request and get either the data in the success state of the resource object we defined earlier of the error state.
