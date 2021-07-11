@@ -15,5 +15,5 @@ images.value = // set the state
 ```
 ***`Observe the live data from outside the view model, like activity or fragment`***
 ```kotlin
-viewModel.images.observe(viewLifecycleOwner, Observer {
+viewModel.images.observe(viewLifecycleOwner, Observer {})
 ```
