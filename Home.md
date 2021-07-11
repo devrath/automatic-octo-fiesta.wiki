@@ -2,8 +2,8 @@ Welcome to the automatic-octo-fiesta wiki!
 
 | Applications | Architecture used |
 | ------------ | ----------------- |
-| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki#recepieapp) | |
-| [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki#imdbmoviesapp) | Clean Architecture |
+| [ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp) | Clean Architecture |
+| [RecepieApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---RecepieApp) | |
 
 
 | **`Useful Test Libraries`** | **`Description`** | **`Online link`** |
@@ -34,32 +34,3 @@ Welcome to the automatic-octo-fiesta wiki!
 | [Boilerplate code to make threading work on the coroutines in the mockK](https://github.com/devrath/automatic-octo-fiesta/wiki/Boiler-plate-code-to-make-threading-work-on-the-coroutines-in-the-mockK) | [Espresso Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Cheat-sheet) |
 | [How to mock classes that are not built using the dependency injection principles](https://github.com/devrath/automatic-octo-fiesta/wiki/How-to-mock-classes-that-are-not-built-using-the-dependency-injection-principles) | [Hamcrest Cheat Sheet](https://github.com/devrath/automatic-octo-fiesta/wiki/Hamcrest-Cheat-sheet) |
 | | [Espresso test Recorder](https://github.com/devrath/automatic-octo-fiesta/wiki/Espresso-Test-Recorder) | 
-
-
-## Applications
-
-### *`RecepieApp`*
-
-`Description`: In this application, There are some recipes in assets, we need to parse the recipes and display them in a list view, and on click of each row in the recipe list we need to display a detailed screen of that recipe and we can set the recipe as favorite and store the selection in shared preferences.
-
-* Using espresso tool both in *Instrumentation test* and *unit test*
-* Setting *custom test runner*, This is useful in switching the mode of storing the key/value pairs for shared preferences
-* Using *robot pattern* - > Useful in separating what from how while writing the tests
-* Testing elements that involve *context* -> How to test the functions that use context
-
-### *`ImdbMoviesApp`*
-**`Correct credentials`**: name: `mail@example.com`, password: `pass`
-
-**`Description`**: In the login screen we are performing the validations on login, if the user enters wrong credentials appropriate message is displayed in the dialog **`->`** If the user enters correct credentials we launch a profile screen **`->`** The profile screen has my movies button **`->`** on click of my movies, we show the list of movies retrieved from the server
-
-* This project is developed using clean architecture. 
-* Each task is a use case and runs in a background thread using co-routines and returns results to the main thread.
-* Hilt dependency injection is used for injecting the dependencies
-* Networking is performed using retrofit 
-* Instrumentation and unit tests are written for the screens
-* For the Instrumentation tests, we are using a Mock server to run tests so that our tests are not dependent on external service for tests.
-* The Instrumentation tests follow robot pattern to separate what from how Thus increasing the lifetime of test cases due to change is a requirement.
-* In the unit tests we are using the concept of faking in order to mimic the repository, service, and API involved.
-
-
-***
