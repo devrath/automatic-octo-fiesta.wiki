@@ -4,6 +4,7 @@
 | [Wrapping the live data in the Util Event class](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#wrapping-the-live-data-in-the-util-event-class) |
 | [Declaring live data observable in view model](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#declaring-live-data-observable-in-the-view-model) |
 | [Creating a Fake repository](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#creating-a-fake-repository) |
+| [Live Data Extension to test the live data]() |
 
 ## Using the Resource util class to relay data from the repository to view-model
 * This `util` class is used to wrap the data object in case of success and failure object in case of failure and return a resource object.
@@ -159,3 +160,7 @@ object AppModule {
     ) = DefaultShoppingRepository(dao, api) as ShoppingRepository
 }
 ```
+
+***
+
+## `Live Data Extension to test the live data`
