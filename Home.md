@@ -2,7 +2,11 @@ Welcome to the automatic-octo-fiesta wiki!
 
 # Our Demo Application
 * **[ImdbMoviesApp](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ImdbMoviesApp)**
-* **Architecture Used**:  Clean Architecture 
+* **Architecture Used**:  `Clean Architecture` 
+* **[Source code](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/ImdbMoviesApp)** 
+
+<img src="https://github.com/devrath/automatic-octo-fiesta/blob/main/images/demo.gif" width="320" height="660"/>
+
 
 ***
 
