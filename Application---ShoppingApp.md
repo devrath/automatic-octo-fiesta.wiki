@@ -1,7 +1,9 @@
 | **`Contents-and-observations`** |
 | -------------- |
-| [Creating a Fake repository](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#creating-a-fake-repository) |
+| [Wrapping the live data in the Util Event class]() |
 | [Declaring live data observable in view model]() |
+| [Creating a Fake repository](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#creating-a-fake-repository) |
+
 
 ## `Declaring live data observable in the view model`
 * When we are creating an observable source like `live data` or `flow` we need to give the ability to modify the live data by the components inside the ViewModel. Then expose a variable for outside so it can be observed.
