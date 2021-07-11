@@ -1,3 +1,5 @@
+**`Project-Source-Code`**: [***Check here***](https://github.com/devrath/automatic-octo-fiesta/tree/main/Projects/Case%20Studies/ShoppingList)
+
 | **`Contents-and-observations`** |
 | -------------- |
 | [Using the Resource util class to relay data from the repository to view-model](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#using-the-resource-util-class-to-relay-data-from-the-repository-to-view-model) |
