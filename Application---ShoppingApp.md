@@ -4,7 +4,7 @@
 | [Wrapping the live data in the Util Event class](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#wrapping-the-live-data-in-the-util-event-class) |
 | [Declaring live data observable in view model](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#declaring-live-data-observable-in-the-view-model) |
 | [Creating a Fake repository](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#creating-a-fake-repository) |
-| [Live Data Extension to test the live data]() |
+| [Live Data Extension to test the live data](https://github.com/devrath/automatic-octo-fiesta/wiki/Application---ShoppingApp#live-data-extension-to-test-the-live-data) |
 
 ## Using the Resource util class to relay data from the repository to view-model
 * This `util` class is used to wrap the data object in case of success and failure object in case of failure and return a resource object.
@@ -164,3 +164,45 @@ object AppModule {
 ***
 
 ## `Live Data Extension to test the live data`
+
+**LiveData.kt**
+```kotlin
+/**
+ * Gets the value of a [LiveData] or waits for it to have one, with a timeout.
+ *
+ * Use this extension from host-side (JVM) tests. It's recommended to use it alongside
+ * `InstantTaskExecutorRule` or a similar mechanism to execute tasks synchronously.
+ */
+@VisibleForTesting(otherwise = VisibleForTesting.NONE)
+fun <T> LiveData<T>.getOrAwaitValueTest(
+    time: Long = 2,
+    timeUnit: TimeUnit = TimeUnit.SECONDS,
+    afterObserve: () -> Unit = {}
+): T {
+    var data: T? = null
+    val latch = CountDownLatch(1)
+    val observer = object : Observer<T> {
+        override fun onChanged(o: T?) {
+            data = o
+            latch.countDown()
+            this@getOrAwaitValueTest.removeObserver(this)
+        }
+    }
+    this.observeForever(observer)
+
+    try {
+        afterObserve.invoke()
+
+        // Don't wait indefinitely if the LiveData is not set.
+        if (!latch.await(time, timeUnit)) {
+            throw TimeoutException("LiveData value was never set.")
+        }
+
+    } finally {
+        this.removeObserver(observer)
+    }
+
+    @Suppress("UNCHECKED_CAST")
+    return data as T
+}
+```
